@@ -1,6 +1,13 @@
 .venv/
+__pycache__/
+*.pyc
+*.pyo
 lecture1.ipynb
 lecture2.ipynb
 lecture4.ipynb
 lecture6.ipynb
 lecture7.ipynb
+lecture10.ipynb
+lecture11.ipynb
+lecture12.ipynb
+lecture13.ipynb
